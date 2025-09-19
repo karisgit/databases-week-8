@@ -53,11 +53,6 @@ A simple and efficient MySQL database for managing library operations including 
 
 **current_loans**: Shows currently borrowed books with member details and overdue status
 
-## Installation
-
-1. Execute the SQL script in your MySQL database
-2. The database `library_db` will be created with all tables and constraints
-3. Sample data is included for testing purposes
 
 ## Usage Examples
 
